@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>КПП 5</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      color: #1a1d26;
+      background: linear-gradient(165deg, #dce0e8, #c5cad6);
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem;
+    }
+    h1 {
+      font-size: 1.25rem;
+      margin: 0 0 0.5rem;
+      color: #243044;
+    }
+    #stamp {
+      font-size: 0.85rem;
+      color: #5a6170;
+      margin-bottom: 1rem;
+    }
+    .btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    button {
+      font: inherit;
+      padding: 0.45rem 1rem;
+      border: none;
+      border-radius: 8px;
+      background: #243044;
+      color: #fff;
+      cursor: pointer;
+    }
+    button:hover { filter: brightness(1.06); }
+    button:active { transform: scale(0.98); }
+    #sumBtn { background: #2d5a4a; }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      border: 1px solid #d0d4dc;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    }
+    pre {
+      margin: 0;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.8rem;
+      line-height: 1.5;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Практична робота №5</h1>
+    <p id="stamp"></p>
+    <div class="btns">
+      <button type="button" id="btn">Оновити вивід</button>
+      <button type="button" id="sumBtn">Ввести числа (prompt)</button>
+    </div>
+    <div class="card">
+      <pre id="out"></pre>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
